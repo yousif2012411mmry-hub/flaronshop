@@ -1,0 +1,19 @@
+name: ZShop
+main: net.zshop.ZShop
+version: ${project.version}
+api-version: '1.20'
+softdepend: [Essentials, Vault]
+commands:
+  shop:
+    description: Open the shop
+    aliases: [market, buy]
+    usage: /shop [gear|brewing|food|spawners|farming|mobdrops|ores]
+  zbal:
+    description: Show your money (internal economy only)
+  zeco:
+    description: Admin economy (internal economy only)
+    usage: /zeco <give|take|set> <player> <amount>
+    permission: zshop.admin
+permissions:
+  zshop.admin:
+    default: op
