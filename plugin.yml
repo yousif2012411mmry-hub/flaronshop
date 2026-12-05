@@ -8,6 +8,8 @@ commands:
     description: Open the shop
     aliases: [market, buy]
     usage: /shop [gear|brewing|food|spawners|farming|mobdrops|ores]
+  sell:
+    description: Open the sell menu
   zbal:
     description: Show your money (internal economy only)
   zeco:
